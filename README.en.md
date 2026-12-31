@@ -29,6 +29,7 @@
 </div>
 
 ## English
+## update to v4.2.4
 
 Keysmith installs instructions onto local AI coding tools: preview, apply, verify, and undo.
 
